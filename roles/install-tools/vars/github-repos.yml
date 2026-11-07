@@ -12,7 +12,6 @@ github_repos:
     - { repo: "https://github.com/cube0x0/BofRoast.git", location: "/opt/BOFs/bofroast" }
     - { repo: "https://github.com/outflanknl/C2-Tool-Collection.git", location: "/opt/BOFs/c2-tool-collection" } 
     - { repo: "https://github.com/GhostPack/Certify.git", location: "/opt/Certify" }
-    - { repo: "https://github.com/ly4k/Certipy.git", location: "/opt/Certipy"}
     - { repo: "https://github.com/jpillora/chisel.git", location: "/opt/chisel" }
     - { repo: "https://github.com/trustedsec/COFFLoader.git", location: "/opt/COFFLoader" }
     - { repo: "https://github.com/jsecu/CredManBOF.git", location: "/opt/BOFs/credmanbof" }
@@ -73,13 +72,11 @@ github_repos:
     - { repo: "https://github.com/0xEr3bus/PoolPartyBof" , location: "/opt/BOFs/poolparty"}
     - { repo: "https://github.com/praetorian-inc/PortBender" , location: "/opt/PortBender"}
     - { repo: "https://github.com/Kevin-Robertson/Powermad/", location: "/opt/powershell/Powermad"}
-    - { repo: "https://github.com/PowerShellMafia/PowerSploit/", location: "/opt/powershell/PowerSploit"}
     - { repo: "https://github.com/jakobfriedl/precompiled-binaries.git", location: "/opt/ADbinaries"}
     - { repo: "https://github.com/GhostPack/PSPKIAudit.git", location: "/opt/PSPKIAudit" }
     - { repo: "https://github.com/csandker/pxethiefy.git", location: "/opt/sccm/pxethiefy"}
     - { repo: "https://github.com/p0dalirius/pydsinternals", location: "/opt/pydsinternals"}
     - { repo: "https://github.com/ShutdownRepo/pywhisker.git" , location: "/opt/pywhisker"}
-    - { repo: "https://github.com/the-useless-one/pywerview", location: "/opt/pywerview"}
     - { repo: "https://github.com/0xZDH/redirect.rules.git", location: "/opt/redirector/redirect.rules" }
     - { repo: "https://github.com/mantvydasb/Red-Team-Infrastructure-Automation.git", location: "/opt/redirector/redteam-infrastructure-automation" }
     - { repo: "https://github.com/k1ng0fn0th1ng/reflectra", location: "/opt/reflectra"}
@@ -166,3 +163,5 @@ github_repos:
     - {repo: "https://github.com/0xthirteen/mtprocess.git", location: "/opt/mtprocess" }
     - {repo: "https://github.com/ccelikanil/DFMI.git", location: "/opt/DFMI" }
     - {repo: "https://github.com/S3N4T0R-0X0/PixelCode-Attack.git", location: "/opt/PixelCode-Attack" }
+    - {repo: "https://github.com/TheCyb3rAlpha/BobTheSmuggler.git", location: "/opt/BobTheSmuggler"}
+    - {repo: "https://github.com/NetSPI/silkwasm.git", location: "/opt/silkwasm"}

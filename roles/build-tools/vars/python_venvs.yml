@@ -1,9 +1,5 @@
 ---
 python_venvs:
-  - name: Certipy
-    chdir: /opt/Certipy
-    venv: .certipy-venv
-    pip_name: .
   - name: Beatrice
     chdir: /opt/beatrice
     venv: .venv
