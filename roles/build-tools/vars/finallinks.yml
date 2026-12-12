@@ -21,6 +21,10 @@ finallinks_required:
   - { src: /opt/scripts/config-infrax.sh, dst: /usr/bin/config-infrax }
   - { src: /opt/scripts/create-tunnel.sh, dst: /usr/bin/create-tunnel }
   - { src: /opt/scripts/check-tunnel.sh, dst: /usr/bin/check-tunnel }
+  - { src: /opt/scripts/add_agent.sh, dst: /usr/bin/add-agent }
+  - { src: /opt/scripts/create-vhost.py, dst: /usr/bin/create-vhost }
+  - { src: /opt/scripts/regen-ssh-host-keys.sh, dst: /usr/bin/regen-ssh-host-keys }
+  - { src: /opt/scripts/remove-vhost.py, dst: /usr/bin/remove-vhost }
 
 finallinks_optional:
   # - { src: "{{ ansible_facts['env']['HOME'] }}/.local/share/pipx/venvs/adidnsdump/bin/adidnsdump", dst: /usr/bin/adidnsdump }

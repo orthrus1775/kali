@@ -15,8 +15,6 @@
 - import_tasks: bloodhound.yml
 - import_tasks: windapsearch.yml
 - import_tasks: limelighter.yml
-- import_tasks: facedancer.yml
-  tags: facedancer
 #- import_tasks: faceprancer.yml
 #  tags: faceprancer
 - import_tasks: titanis.yml

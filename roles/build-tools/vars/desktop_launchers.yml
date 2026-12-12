@@ -6,7 +6,7 @@ desktop_launchers:
     exec: /opt/AdaptixC2/dist/AdaptixClient
     icon: /opt/AdaptixC2/AdaptixClient/Resources/Logo.png
     path: /opt/AdaptixC2/dist
-  - c2: cobaltstrike
-    name: CobaltStrike
-    exec: /opt/cobaltstrike/cobaltstrike
-    path: /opt/cobaltstrike
+  # - c2: cobaltstrike
+  #   name: CobaltStrike
+  #   exec: /opt/cobaltstrike/cobaltstrike
+  #   path: /opt/cobaltstrike

@@ -17,33 +17,33 @@
   become: true
   become_method: sudo
 
-- name: Install custom wallpaper
-  ansible.builtin.copy:
-    src: "{{ desktop_wallpaper_filename }}"
-    dest: "{{ desktop_wallpaper_path }}"
-    mode: "0644"
-  become: true
-  become_method: sudo
+# - name: Install custom wallpaper
+#   ansible.builtin.copy:
+#     src: "{{ desktop_wallpaper_filename }}"
+#     dest: "{{ desktop_wallpaper_path }}"
+#     mode: "0644"
+#   become: true
+#   become_method: sudo
 
-- name: Copy wallpaper into the user Pictures folder
-  ansible.builtin.copy:
-    src: "{{ desktop_wallpaper_filename }}"
-    dest: "{{ desktop_home }}/Pictures/{{ desktop_wallpaper_filename }}"
-    owner: "{{ desktop_user }}"
-    group: "{{ desktop_group }}"
-    mode: "0644"
-  become: true
-  become_method: sudo
+# - name: Copy wallpaper into the user Pictures folder
+#   ansible.builtin.copy:
+#     src: "{{ desktop_wallpaper_filename }}"
+#     dest: "{{ desktop_home }}/Pictures/{{ desktop_wallpaper_filename }}"
+#     owner: "{{ desktop_user }}"
+#     group: "{{ desktop_group }}"
+#     mode: "0644"
+#   become: true
+#   become_method: sudo
 
-- name: Point Kali default 16x9 wallpaper at the custom image
-  ansible.builtin.file:
-    src: "{{ desktop_wallpaper_path }}"
-    dest: /usr/share/backgrounds/kali-16x9/default
-    state: link
-    force: true
-  become: true
-  become_method: sudo
-  failed_when: false
+# - name: Point Kali default 16x9 wallpaper at the custom image
+#   ansible.builtin.file:
+#     src: "{{ desktop_wallpaper_path }}"
+#     dest: /usr/share/backgrounds/kali-16x9/default
+#     state: link
+#     force: true
+#   become: true
+#   become_method: sudo
+#   failed_when: false
 
 - name: Create user xfconf directory
   ansible.builtin.file:
