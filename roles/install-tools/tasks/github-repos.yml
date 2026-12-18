@@ -13,6 +13,10 @@
     single_branch: true
     force: true
   loop: "{{ github_repos }}"
+  register: git_clone_result
+  retries: 3
+  delay: 15
+  until: git_clone_result is not failed
   become: true
   become_method: sudo
 
