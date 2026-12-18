@@ -25,7 +25,7 @@ Optional flags (pick what you need, not all of them):
 packer build -var headless=true .
 
 # Local installer ISO instead of downloading (checksum must match that file)
-packer build -var iso_url=C:\isos\kali-linux-2026.2-installer-amd64.iso .
+packer build -var iso_url=C:\isos\kali-linux-2026.3-installer-amd64.iso .
 
 # Rebuild over an existing output-kali directory
 packer build -force .
@@ -47,10 +47,10 @@ After you boot the VM:
 
 ```sh
 cd ~/kali
-
+ansible-playbook main.yml
 ```
 
-`-K` prompts for the become password. The Packer image also has passwordless sudo for the build user.
+The Packer image grants the build user passwordless sudo, so no `-K` flag is needed. The playbook removes passwordless sudo at the end as part of the cleanup role, replacing it with a normal sudoers entry that requires a password.
 
 ### Networking issues
 

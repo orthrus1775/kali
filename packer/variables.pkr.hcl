@@ -12,8 +12,8 @@ variable "iso_url" {
 
 variable "iso_checksum" {
   type        = string
-  default     = "sha256:6dbefacc95e3b556c19c48e8bae39b8b505e2d3a1aba0bfb7ab62b036c3d2ba3"
-  description = "Checksum of kali-linux-2026.2-installer-amd64.iso. Change this if you change kali_version or iso_url."
+  default     = "sha256:db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f"
+  description = "Checksum of kali-linux-2026.3-installer-amd64.iso. Change this if you change kali_version or iso_url."
 }
 
 variable "vm_name" {
@@ -50,7 +50,7 @@ variable "git_repo" {
 
 variable "git_branch" {
   type        = string
-  default     = "CL2026"
+  default     = "master"
   description = "Branch to check out when cloning git_repo."
 }
 
@@ -107,7 +107,7 @@ variable "firmware" {
 
 variable "output_directory" {
   type    = string
-  default = "output-kali"
+  default = "output-2026.3Kali_build"
 }
 
 variable "format" {
