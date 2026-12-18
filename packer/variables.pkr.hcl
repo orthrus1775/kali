@@ -1,6 +1,6 @@
 variable "kali_version" {
   type        = string
-  default     = "2026.2"
+  default     = "2026.3"
   description = "Kali release used when iso_url is empty. Must match the ISO that iso_checksum belongs to."
 }
 
@@ -18,7 +18,7 @@ variable "iso_checksum" {
 
 variable "vm_name" {
   type    = string
-  default = "CL26Kali"
+  default = "2026.3Kali"
 }
 
 variable "hostname" {
