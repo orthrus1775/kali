@@ -15,4 +15,11 @@
   shell: "{{ build_dir.path }}/nim-install.sh"    
 
 - name: "Installing packages with Nimble"
-  shell: "export PATH=$HOME/.nimble/bin:$PATH && nimble install winim nimcrypto docopt psutil nimprotect supersnappy argparse ptr_math strenc libp2p ws zippy iputils socks5 daemon tiny_sqlite dnsclient -y"
+  shell: "export PATH=$HOME/.nimble/bin:$PATH && nimble install winim nimcrypto docopt psutil nimprotect supersnappy argparse ptr_math strenc ws zippy iputils socks5 daemon tiny_sqlite dnsclient -y"
+
+- name: "Installing libp2p with Nimble"
+  shell: "export PATH=$HOME/.nimble/bin:$PATH && nimble install libp2p -y"
+  register: libp2p_result
+  retries: 3
+  delay: 30
+  until: libp2p_result is not failed
