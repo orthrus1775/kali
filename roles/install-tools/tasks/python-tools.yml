@@ -4,7 +4,6 @@
     name: "{{ item.name }}"
     source: "{{ item.url }}"
     state: install
-    system_site_packages: true
   loop: "{{ pipx_git_tools }}"
   ignore_errors: true
 
@@ -12,6 +11,5 @@
   community.general.pipx:
     name: "{{ item }}"
     state: latest
-    system_site_packages: true
   loop: "{{ pipx_packages }}"
   ignore_errors: true
